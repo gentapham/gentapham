@@ -47,25 +47,6 @@ debuff:    Low heat resistance — best performance in an air-conditioned room
 
 <img src="svg/divider.svg" width="100%" alt="" />
 
-<h2 align="center">📜 03 // QUEST LOG</h2>
-
-| # | Quest | Guild | Time |
-|:-:|:--|:--|:-:|
-| 01 | **Game Operations** — TS3 Chiến Thần Ký | KKSoft | 06/2026 – 11/2026 |
-| 02 | **Tester & Web Developer** | Blue Dream Technology | 09/2025 – 05/2026 |
-| 03 | **Game Operations** — Huyền Thoại Nhẫn Giả, Đỉnh Phong Tam Quốc | GOSU | 07/2024 – 08/2025 |
-| 04 | **Operations Support & Tester** — Tam Quốc Chí 2D | DzoGame | 09/2020 – 06/2024 |
-| 05 | **Collaborator (GS5)** — Crossfire Legends | VNG | 04/2017 – 04/2019 |
-
-<img src="svg/divider.svg" width="100%" alt="" />
-
-<h2 align="center">📊 04 // PLAYER STATS</h2>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gentapham&show_icons=true&hide_border=true&bg_color=0b0705&title_color=ff7a1a&icon_color=fbbf24&text_color=fbeee2&ring_color=ff7a1a" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gentapham&layout=compact&hide_border=true&bg_color=0b0705&title_color=ff7a1a&text_color=fbeee2" alt="Top languages" />
-</p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/▶_GG_WP-THANKS_FOR_VISITING-ff7a1a?style=for-the-badge&labelColor=150e0a" alt="GG WP" />
 </p>
