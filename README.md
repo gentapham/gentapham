@@ -3,10 +3,10 @@
 </a>
 
 <p align="center">
-  <a href="https://genta.click/"><img src="https://img.shields.io/badge/PORTFOLIO-genta.click-ff7a1a?style=for-the-badge&labelColor=150e0a" alt="Portfolio" /></a>
-  <a href="https://steamcommunity.com/id/mynameisgenta"><img src="https://img.shields.io/badge/STEAM-mynameisgenta-fbbf24?style=for-the-badge&logo=steam&logoColor=fbbf24&labelColor=150e0a" alt="Steam" /></a>
-  <a href="https://www.facebook.com/mynameisgenta/"><img src="https://img.shields.io/badge/FACEBOOK-mynameisgenta-ff7a1a?style=for-the-badge&logo=facebook&logoColor=ff7a1a&labelColor=150e0a" alt="Facebook" /></a>
-  <a href="mailto:gentapham@gmail.com"><img src="https://img.shields.io/badge/EMAIL-gentapham-fbbf24?style=for-the-badge&logo=gmail&logoColor=fbbf24&labelColor=150e0a" alt="Email" /></a>
+  <a href="https://genta.click/"><img src="svg/link-portfolio.svg" width="24%" alt="Portfolio: genta.click" /></a>
+  <a href="https://steamcommunity.com/id/mynameisgenta"><img src="svg/link-steam.svg" width="24%" alt="Steam: mynameisgenta" /></a>
+  <a href="https://www.facebook.com/mynameisgenta/"><img src="svg/link-facebook.svg" width="24%" alt="Facebook: mynameisgenta" /></a>
+  <a href="mailto:gentapham@gmail.com"><img src="svg/link-email.svg" width="24%" alt="Email: gentapham@gmail.com" /></a>
 </p>
 
 <img src="svg/divider.svg" width="100%" alt="" />
