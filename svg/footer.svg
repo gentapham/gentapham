@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="GG WP — thanks for visiting">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a1a"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff7a1a" stop-opacity=".35"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#33231a" opacity=".55"/></pattern>
+  </defs>
+  <clipPath id="f"><rect width="1200" height="170" rx="14"/></clipPath>
+  <style>
+    .hud { font-family: 'Chakra Petch', 'Rajdhani', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    @keyframes slide { to { transform: translateX(-1200px); } }
+    @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: .15; } }
+    @keyframes rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(-170px); opacity: 0; } }
+    .w1 { animation: slide 14s linear infinite; }
+    .w2 { animation: slide 9s linear infinite; }
+    .w3 { animation: slide 6s linear infinite; }
+    .blink { animation: blink 1.4s steps(1) infinite; }
+    .e { animation: rise linear infinite; opacity: 0; }
+  </style>
+  <g clip-path="url(#f)">
+    <rect width="1200" height="170" fill="#0b0705"/>
+    <rect width="1200" height="170" fill="url(#grid)"/>
+    <path class="w1" d="M0 112 L0 112.0 L50 118.0 L100 122.4 L150 124.0 L200 122.4 L250 118.0 L300 112.0 L350 106.0 L400 101.6 L450 100.0 L500 101.6 L550 106.0 L600 112.0 L650 118.0 L700 122.4 L750 124.0 L800 122.4 L850 118.0 L900 112.0 L950 106.0 L1000 101.6 L1050 100.0 L1100 101.6 L1150 106.0 L1200 112.0 L1250 118.0 L1300 122.4 L1350 124.0 L1400 122.4 L1450 118.0 L1500 112.0 L1550 106.0 L1600 101.6 L1650 100.0 L1700 101.6 L1750 106.0 L1800 112.0 L1850 118.0 L1900 122.4 L1950 124.0 L2000 122.4 L2050 118.0 L2100 112.0 L2150 106.0 L2200 101.6 L2250 100.0 L2300 101.6 L2350 106.0 L2400 112.0 V170 H0 Z" fill="#ff7a1a" opacity=".22"/>
+    <path class="w2" d="M0 126 L0 135.0 L50 134.1 L100 131.0 L150 126.6 L200 122.1 L250 118.5 L300 117.0 L350 117.9 L400 121.0 L450 125.4 L500 129.9 L550 133.5 L600 135.0 L650 134.1 L700 131.0 L750 126.6 L800 122.1 L850 118.5 L900 117.0 L950 117.9 L1000 121.0 L1050 125.4 L1100 129.9 L1150 133.5 L1200 135.0 L1250 134.1 L1300 131.0 L1350 126.6 L1400 122.1 L1450 118.5 L1500 117.0 L1550 117.9 L1600 121.0 L1650 125.4 L1700 129.9 L1750 133.5 L1800 135.0 L1850 134.1 L1900 131.0 L1950 126.6 L2000 122.1 L2050 118.5 L2100 117.0 L2150 117.9 L2200 121.0 L2250 125.4 L2300 129.9 L2350 133.5 L2400 135.0 V170 H0 Z" fill="#ff7a1a" opacity=".45"/>
+    <path class="w3" d="M0 142 L0 143.0 L50 139.4 L100 136.5 L150 135.1 L200 135.5 L250 137.7 L300 141.0 L350 144.6 L400 147.5 L450 148.9 L500 148.5 L550 146.3 L600 143.0 L650 139.4 L700 136.5 L750 135.1 L800 135.5 L850 137.7 L900 141.0 L950 144.6 L1000 147.5 L1050 148.9 L1100 148.5 L1150 146.3 L1200 143.0 L1250 139.4 L1300 136.5 L1350 135.1 L1400 135.5 L1450 137.7 L1500 141.0 L1550 144.6 L1600 147.5 L1650 148.9 L1700 148.5 L1750 146.3 L1800 143.0 L1850 139.4 L1900 136.5 L1950 135.1 L2000 135.5 L2050 137.7 L2100 141.0 L2150 144.6 L2200 147.5 L2250 148.9 L2300 148.5 L2350 146.3 L2400 143.0 V170 H0 Z" fill="url(#a)" opacity=".9"/>
+    <circle class="e" cx="60" cy="175" r="1.4" fill="#ff7a1a" style="animation-duration:5.0s;animation-delay:-0.0s"/><circle class="e" cx="157" cy="175" r="2.0" fill="#fbbf24" style="animation-duration:7.0s;animation-delay:-1.3s"/><circle class="e" cx="254" cy="175" r="2.6" fill="#ff7a1a" style="animation-duration:9.0s;animation-delay:-2.6s"/><circle class="e" cx="351" cy="175" r="1.4" fill="#fbbf24" style="animation-duration:6.0s;animation-delay:-3.9s"/><circle class="e" cx="448" cy="175" r="2.0" fill="#ff7a1a" style="animation-duration:8.0s;animation-delay:-5.2s"/><circle class="e" cx="545" cy="175" r="2.6" fill="#fbbf24" style="animation-duration:5.0s;animation-delay:-6.5s"/><circle class="e" cx="642" cy="175" r="1.4" fill="#ff7a1a" style="animation-duration:7.0s;animation-delay:-7.8s"/><circle class="e" cx="739" cy="175" r="2.0" fill="#fbbf24" style="animation-duration:9.0s;animation-delay:-9.1s"/><circle class="e" cx="836" cy="175" r="2.6" fill="#ff7a1a" style="animation-duration:6.0s;animation-delay:-10.4s"/><circle class="e" cx="933" cy="175" r="1.4" fill="#fbbf24" style="animation-duration:8.0s;animation-delay:-11.7s"/><circle class="e" cx="1030" cy="175" r="2.0" fill="#ff7a1a" style="animation-duration:5.0s;animation-delay:-13.0s"/><circle class="e" cx="1127" cy="175" r="2.6" fill="#fbbf24" style="animation-duration:7.0s;animation-delay:-14.3s"/>
+    <g class="hud" text-anchor="middle">
+      <text x="600" y="52" font-size="34" font-weight="800" letter-spacing="8" fill="url(#a)">GG WP</text>
+      <text x="600" y="78" font-size="12" letter-spacing="4" fill="#fbeee2">THANKS FOR VISITING</text>
+      <text class="blink" x="600" y="102" font-size="11" letter-spacing="3" fill="#fbbf24">▶ CONTINUE?  GENTA.CLICK</text>
+    </g>
+  </g>
+  <rect width="1200" height="170" rx="14" fill="none" stroke="#33231a" stroke-width="2"/>
+</svg>

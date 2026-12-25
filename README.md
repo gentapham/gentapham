@@ -45,8 +45,6 @@ debuff:    Low heat resistance — best performance in an air-conditioned room
   <img src="https://img.shields.io/badge/Figma-150e0a?style=for-the-badge&logo=figma&logoColor=fbbf24" alt="Figma" />
 </p>
 
-<img src="svg/divider.svg" width="100%" alt="" />
-
-<p align="center">
-  <img src="https://img.shields.io/badge/▶_GG_WP-THANKS_FOR_VISITING-ff7a1a?style=for-the-badge&labelColor=150e0a" alt="GG WP" />
-</p>
+<a href="https://genta.click/" target="_blank">
+  <img src="svg/footer.svg" width="100%" alt="GG WP — thanks for visiting" />
+</a>
