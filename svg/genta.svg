@@ -53,7 +53,7 @@
     @keyframes spin   { to { transform: rotate(360deg); } }
     @keyframes spinR  { to { transform: rotate(-360deg); } }
     @keyframes scan   { 0% { transform: translateY(-80px); } 100% { transform: translateY(640px); } }
-    @keyframes fill   { 0% { width: 0; } 30%, 100% { width: 59px; } }
+    @keyframes fill   { 0% { width: 0; } 30%, 100% { width: 62px; } }
     @keyframes shine  { 0% { transform: translateX(-60px); } 100% { transform: translateX(340px); } }
     @keyframes inL    { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: none; } }
     @keyframes inR    { from { opacity: 0; transform: translateX(30px); }  to { opacity: 1; transform: none; } }
@@ -174,7 +174,7 @@
         <text id="next" x="1124" y="398" text-anchor="end">NEXT · LV.29</text>
       </g>
       <rect x="816" y="406" width="308" height="6" fill="#33231a"/>
-      <rect id="xp" class="xp" x="816" y="406" width="59" height="6" fill="url(#bar)"/>
+      <rect id="xp" class="xp" x="816" y="406" width="62" height="6" fill="url(#bar)"/>
 
       <!-- stats -->
       <g class="hud" font-size="11" letter-spacing="2">
